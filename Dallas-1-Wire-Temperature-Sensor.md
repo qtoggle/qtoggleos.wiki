@@ -23,6 +23,10 @@
 
 * Make sure the modules `w1-gpio` and `w1-thermo` are loaded:
 
-        lsmod | grep w1
+        # lsmod | grep w1
+        w1_therm               16384  0 
+        w1_gpio                16384  0 
+        wire                   40960  2 w1_therm,w1_gpio
+
 
 * Make sure your sensor is properly connected and has the needed resistor between Data and VCC pins.
