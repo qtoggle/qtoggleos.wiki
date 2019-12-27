@@ -1,3 +1,4 @@
+This page will help you install and use a Dallas 1-wire temperature sensor (typically a `DS18B20`) with qToggleOS.
 
 ### Instructions
 
@@ -12,7 +13,7 @@
 
 3. Follow the instructions from [qtoggleserver-dallastemp](https://github.com/qtoggle/qtoggleserver-dallastemp)  to install and add support for Dallas temperature sensors to your qToggleServer.
 
-4. Reboot.
+4. Reboot. The temperature port should show up in your qToggleServer.
 
 ### Troubleshooting
 
