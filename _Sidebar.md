@@ -2,8 +2,6 @@
 * [[Installation]]
 * [[Configuration]]
     * [[HTTPS]]
-    ---
-    * [[Dallas 1 Wire Temperature Sensor]]
-* [[FAQ]]
+* [[Specific Setup Instructions]]
 * [[Troubleshooting]]
 * [[Development]]
