@@ -29,8 +29,19 @@ There are a few system settings that can and should be adjusted via the web app.
 
 The device name plays an important role in a master-slave qToggle setup and also represents the *hostname* of your board on the network. Use simple names made of non-accented letters, numbers and dashes.
 
-##### Timezone
+##### Administrator Password, Normal Password and View-only Password
 
+Every qToggle device has the following roles:
+
+ * administrator role - unlimited privileges, used for administrative purposes
+ * normal role - daily, regular usage with no access to settings
+ * view-only role - can only view the state of your qToggle device
+
+It is important to set up strong passwords for at least the administrator and normal roles, since these roles can do damage to your home automation.
+
+##### System Date/Time
+
+The system date/time is automatically managed by the OS so you should change it via the app.
 
 ##### WiFi Configuration
 ##### IP Configuration
