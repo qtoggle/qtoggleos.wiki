@@ -29,7 +29,7 @@ There are a few system settings that can and should be adjusted via the web app.
 
 The device name plays an important role in a master-slave qToggle setup and also represents the *hostname* of your board on the network. Use simple names made of non-accented letters, numbers and dashes.
 
-##### Administrator Password, Normal Password and View-only Password
+##### Administrator/Normal/View-only Password
 
 Every qToggle device has the following roles:
 
