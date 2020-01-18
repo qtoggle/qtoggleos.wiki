@@ -23,7 +23,7 @@ See [Partitions](https://github.com/ccrisan/thingos/wiki/Partitions) for more de
 
 ### System Settings
 
-There are a few system settings that can and should be adjusted via the web app. Just go to the *Settings* section in the app and you'll notice the following system settings:
+There are a few system settings that can and should be adjusted via the web app. Just go to the *Settings* page in the app and you'll notice the following system settings:
 
 ##### Device Name
 
@@ -34,7 +34,7 @@ The device name plays an important role in a master-slave qToggle setup and also
 Every qToggle device has the following roles:
 
  * administrator role - unlimited privileges, used for administrative purposes
- * normal role - daily, regular usage with no access to settings
+ * normal role - daily, regular usage with no access to the Settings page
  * view-only role - can only view the state of your qToggle device
 
 It is important to set up strong passwords for at least the administrator and normal roles, since these roles can do damage to your home automation.
@@ -43,7 +43,14 @@ It is important to set up strong passwords for at least the administrator and no
 
 The system date/time is automatically managed by the OS so you should change it via the app.
 
+##### Timezone
+
+Choose the correct timezone of your device, so that the local time is used when writing time-based automation rules.
+
 ##### WiFi Configuration
+
+Since you're already viewing the app *Settings* page, your qToggle device has network access, whether wired or wireless. Nevertheless, you can change or remove your WiFi network name and password using this field. Be sure to enter data correctly so that you don't break the device's network access.
+
 ##### IP Configuration
 
 ### OS Configuration
