@@ -17,19 +17,19 @@ This page will help you install and use a Dallas 1-wire temperature sensor (typi
 
    Alternatively, you can restart the following services manually:
 
-        $ service dtoverlays restart
-        $ service qtoggleserver restart
+        # service dtoverlays restart
+        # service qtoggleserver restart
 
 ### Troubleshooting
 
 * You should see the detected devices in `/sys/bus/w1/devices`:
 
-        $ ls /sys/bus/w1/devices/
+        # ls /sys/bus/w1/devices/
         28-00000b247706 w1_bus_master1
 
 * Make sure the modules `w1-gpio` and `w1-thermo` are loaded:
 
-        $ lsmod | grep w1
+        # lsmod | grep w1
         w1_therm               16384  0 
         w1_gpio                16384  0 
         wire                   40960  2 w1_therm,w1_gpio
