@@ -1,3 +1,11 @@
+Topics
+
+ * [qtoggleserver.conf](#qtoggleserver-conf)
+ * [System Settings](#system-settings)
+ * [OS Configuration](#os-configuration)
+
+---
+
 ### qtoggleserver.conf
 
 qToggleServer is configured via the [`qtoggleserver.conf`](https://github.com/qtoggle/qtoggleserver/wiki/qtoggleserver.conf) file that lives in `/data/etc`. At first boot it is copied from `/etc/qtoggleserver.conf` which is a system-provided default configuration.
@@ -14,5 +22,17 @@ To edit the configuration file you can:
 See [Partitions](https://github.com/ccrisan/thingos/wiki/Partitions) for more details on the partitions layout.
 
 ### System Settings
+
+There are a few system settings that can and should be adjusted via the web app. Just go to the *Settings* section in the app and you'll notice the following system settings:
+
+##### Device Name
+
+The device name plays an important role in a master-slave qToggle setup and also represents the *hostname* of your system on the network. Use simple names made of non-accented letters, numbers and dashes.
+
+##### Timezone
+
+
+##### WiFi Configuration
+##### IP Configuration
 
 ### OS Configuration
