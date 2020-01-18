@@ -53,4 +53,6 @@ Since you're already viewing the app *Settings* page, your qToggle device has ne
 
 ##### IP Configuration
 
+Since you're already viewing the app *Settings* page, your qToggle device has a working IP configuration. You may want though to set up a static IP using this field. Be sure to enter data correctly so that you don't break the device's network access.
+
 ### OS Configuration
