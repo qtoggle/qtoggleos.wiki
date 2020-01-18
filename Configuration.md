@@ -12,7 +12,7 @@ qToggleServer is configured via the [`qtoggleserver.conf`](https://github.com/qt
 
 To edit the configuration file you can:
 
- * log in remotely using [[SSH|SSH Remote Access]] and use the `nano` editor:
+ * log in remotely using [SSH](https://github.com/ccrisan/thingos/wiki/SSH) and use the `nano` editor:
 
         # nano /data/etc/qtoggleserver.conf
 
@@ -37,7 +37,9 @@ Every qToggle device has the following roles:
  * normal role - daily, regular usage with no access to the Settings page
  * view-only role - can only view the state of your qToggle device
 
-It is important to set up strong passwords for at least the administrator and normal roles, since these roles can do damage to your home automation.
+By default, all passwords are empty. It is important to set up strong passwords for at least the administrator and normal roles, since these roles can do damage to your home automation.
+
+The administrator password is also used when logging in remotely using [SSH](https://github.com/ccrisan/thingos/wiki/SSH) with user `root` or its alias `admin`. This is yet another reason for setting a strong administrator password.
 
 ##### System Date/Time
 
