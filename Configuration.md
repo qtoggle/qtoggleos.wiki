@@ -27,7 +27,7 @@ There are a few system settings that can and should be adjusted via the web app.
 
 ##### Device Name
 
-The device name plays an important role in a master-slave qToggle setup and also represents the *hostname* of your system on the network. Use simple names made of non-accented letters, numbers and dashes.
+The device name plays an important role in a master-slave qToggle setup and also represents the *hostname* of your board on the network. Use simple names made of non-accented letters, numbers and dashes.
 
 ##### Timezone
 
