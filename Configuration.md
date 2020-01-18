@@ -49,10 +49,15 @@ Choose the correct timezone of your device, so that the local time is used when 
 
 ##### WiFi Configuration
 
-Since you're already viewing the app *Settings* page, your qToggle device has network access, whether wired or wireless. Nevertheless, you can change or remove your WiFi network name and password using this field. Be sure to enter data correctly so that you don't break the device's network access.
+Since you're already viewing the app *Settings* page, your qToggleOS device has network access, whether wired or wireless. Nevertheless, you can change or remove your WiFi network name and password using this field. Be sure to enter data correctly so that you don't break the device's network access.
 
 ##### IP Configuration
 
-Since you're already viewing the app *Settings* page, your qToggle device has a working IP configuration. You may want though to set up a static IP using this field. Be sure to enter data correctly so that you don't break the device's network access.
+Since you're already viewing the app *Settings* page, your qToggleOS device has a working IP configuration. You may want though to set up a static IP using this field. Be sure to enter data correctly so that you don't break the device's network access.
 
 ### OS Configuration
+
+qToggleOS is based on [thingOS](https://github.com/ccrisan/thingos) so you'll find a lot of operating system-related information by reading the [thingOS wiki](https://github.com/ccrisan/thingos/wiki).
+
+Most of the configuration files are already provided by qToggleOS and come with default values that provide a reasonable out-of-the-box experience. There are however some optional features that you'll probably want to configure:
+
