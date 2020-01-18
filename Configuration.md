@@ -61,3 +61,5 @@ qToggleOS is based on [thingOS](https://github.com/ccrisan/thingos) so you'll fi
 
 Most of the configuration files are already provided by qToggleOS and come with default values that provide a reasonable out-of-the-box experience. There are however some optional features that you'll probably want to configure:
 
+ * [[Dynamic DNS]]
+ * [[HTTPS]]
