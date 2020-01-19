@@ -22,11 +22,11 @@ Unfortunately, a DNS domain name is not enough for you to access the device that
 
 If you don't already have a dynamic DNS domain name in place, you have a few options to get one.
 
-##### Your ISP
+#### Your ISP
 
 Some Internet service providers offer dynamic DNS services for their customers. It may be worth contacting your ISP and asking for the availability of such a service.
 
-##### DuckDNS
+#### DuckDNS
 
 [DuckDNS](https://www.duckdns.org/) is a free, simple and straight forward dynamic DNS service. Once your account is registered, it will give you up to 5 domain names of the following form: `<subdomain>.duckdns.org`. You'll also need the *token* that is shown on their homepage.
 
@@ -34,7 +34,7 @@ In order to keep your dynamic DNS up-to-date, create the [`/data/etc/dyndns-upda
 
     curl -Ssf "https://www.duckdns.org/update?domains=<subdomain>.duckdns.org&token=<token>"
 
-##### Afraid
+#### Afraid
 
 [Afraid.org](https://freedns.afraid.org/) is a fully fledged DNS service that also offers free dynamic DNS.
 
@@ -42,7 +42,7 @@ The update URL can be found under Dynamic DNS > Direct URL. Just copy the link a
 
     curl -Ssf "http://freedns.afraid.org/dynamic/update.php?<yourtoken>"
 
-##### NoIP
+#### NoIP
 
 For [NoIP](https://www.noip.com/), you'll need your username, password and full domain name to form the following command and add it to [`/data/etc/dyndns-update.sh`](https://github.com/ccrisan/thingos/wiki/dyndns-update.sh):
 
