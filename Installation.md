@@ -53,7 +53,7 @@ The missing *generation* refers to the first generation. **It is important to ch
 
 #### Writing Image From Windows
 
-If you're running Windows on your laptop, follow [these instructions](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md) to write the image. **Make sure to extract the compressed image file first**.
+If you're running Windows on your laptop, follow [these instructions](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md) to write the image, but **make sure to extract the compressed image file first**.
 
 #### Writing Image From Linux or macOS
 
@@ -79,7 +79,7 @@ If you prefer a static IP instead of DHCP, just run the script as follows (repla
 
     $ sudo ./writeimage.sh -d /dev/mmcblk0 -i /path/to/qtoggleos-raspberrypi<gen>-<version>.img.xz -s '192.168.1.101/24:192.168.1.1:8.8.8.8'
 
-In fact, any other image writing method should work, including using the Unix `dd` command. You can even use [Etcher](https://www.balena.io/etcher/) which is available for Linux and OSX, if you prefer a friendly user interface.
+In fact, any other image writing method should work, including using the Unix `dd` command. You can even use [Etcher](https://www.balena.io/etcher/) which is available for Linux and macOS, if you prefer a friendly user interface.
 
 ### Initial Boot
 
