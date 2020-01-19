@@ -51,7 +51,9 @@ For [NoIP](https://www.noip.com/), you'll need your username, password and full 
 
 ### Usage
 
-To use your dynamic DNS domain name, simply point your browser to the given domain name, using `http` or `https`, depending on whether you have configured [[HTTPS]] or not. For example, when using a `DuckDNS` with a subdomain called `john-home` and HTTPS enabled, your URL would be:
+To use your dynamic DNS domain name, simply point your browser to the given domain name, using `http` or `https`, depending on whether you have configured [[HTTPS]] or not.
+
+For example, when using a `DuckDNS` with a subdomain called `john-home` and HTTPS enabled, your URL would be:
 
     https://john-home.duckdns.org
 
