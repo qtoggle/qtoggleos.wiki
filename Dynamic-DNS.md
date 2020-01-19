@@ -24,3 +24,17 @@ Some Internet service providers offer dynamic DNS services for their customers. 
 In order to keep your dynamic DNS up-to-date, create the [`/data/etc/dyndns-update.sh`](https://github.com/ccrisan/thingos/wiki/dyndns-update.sh) file and place the following DNS command inside:
 
     curl -Ssf "https://www.duckdns.org/update?domains=<subdomain>.duckdns.org&token=<token>"
+
+##### Afraid
+
+[Afraid.org](https://freedns.afraid.org/) is a fully fledged DNS service that also offers free dynamic DNS.
+
+The update URL can be found under Dynamic DNS > Direct URL. Just copy the link and add it to [`/data/etc/dyndns-update.sh`](https://github.com/ccrisan/thingos/wiki/dyndns-update.sh):
+
+    curl -Ssf "http://freedns.afraid.org/dynamic/update.php?<yourtoken>"
+
+##### NoIP
+
+For [NoIP](https://www.noip.com/), you'll need your username, password and full domain name to form the following command and add it to [`/data/etc/dyndns-update.sh`](https://github.com/ccrisan/thingos/wiki/dyndns-update.sh):
+
+    curl -Ssf "http://<yourusername>:<yourpassword>@dynupdate.no-ip.com/nic/update?hostname=<yourdomain>"
