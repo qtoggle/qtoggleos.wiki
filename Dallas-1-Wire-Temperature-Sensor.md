@@ -11,9 +11,14 @@ This page will help you install and use a Dallas 1-wire temperature sensor (typi
 
     For more details on dtoverlays, see [this](https://github.com/ccrisan/thingos/wiki/dtoverlays).
 
-3. Follow the instructions from [qtoggleserver-dallastemp](https://github.com/qtoggle/qtoggleserver-dallastemp)  to install and add support for Dallas temperature sensors to your qToggleServer.
+3. Find the address of your sensor(s):
 
-4. Reboot. The temperature port should show up in your qToggleServer.
+    # ls -1 /sys/bus/w1/devices/*/w1_slave | grep -oE '28-[^/]+'
+    28-00000deadbee
+
+4. Follow the instructions from [qtoggleserver-dallastemp](https://github.com/qtoggle/qtoggleserver-dallastemp) to install and add support for Dallas temperature sensors to your qToggleServer.
+
+5. Reboot. The temperature port should show up in your qToggleServer.
 
    Alternatively, you can restart the following services manually:
 
