@@ -1,7 +1,7 @@
 Topics
 
  * [Requirements](#requirements)
- * [Downloading & SD Card Preparation](#downloading--sd-card-preparation)
+ * [SD Card Preparation](#sd-card-preparation)
  * [Initial Boot](#initial-boot)
  * [Troubleshooting](#troubleshooting)
 
@@ -23,7 +23,33 @@ Topics
  * an HDMI monitor and a keyboard, in case you must do some troubleshooting in the absence of a network connection
  * various peripherals, such as sensors and GPIO expansion boards, that you may wish to use
 
-### Downloading & SD Card Preparation
+### SD Card Preparation
+
+##### Download OS Image
+
+All versions and variants of the OS images are available for download on the [Releases](https://github.com/qtoggle/qtoggleos/releases) page.
+
+Choose the *Latest release*, unless you know what you're doing. At the end of the release notes, you'll find download links corresponding to all Raspberry Pi generations, of the following format:
+
+    qtoggleos-raspberrypi<generation>-<version>.img.xz
+
+The missing *generation* refers to the first generation. Fi - generation correspondence:
+
+| Model                         | Generation   |
+|-------------------------------|--------------|
+| Raspberry Pi Model A          | Generation 1 |
+| Raspberry Pi Model B          | Generation 1 |
+| Raspberry Pi Model A+         | Generation 1 |
+| Raspberry Pi Model B+         | Generation 1 |
+| Raspberry Pi Compute Module   | Generation 1 |
+| Raspberry Pi Zero             | Generation 1 |
+| Raspberry Pi Zero W           | Generation 1 |
+| Raspberry Pi 2 B              | Generation 2 |
+| Raspberry Pi 3 B              | Generation 3 |
+| Raspberry Pi 3 B+             | Generation 3 |
+| Raspberry Pi 3 A              | Generation 3 |
+| Raspberry Pi Compute Module 3 | Generation 3 |
+| Raspberry Pi 4                | Generation 4 |    
 
 ### Initial Boot
 
