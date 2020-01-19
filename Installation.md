@@ -53,11 +53,11 @@ The missing *generation* refers to the first generation. **It is important to ch
 
 #### Writing Image From Windows
 
-If you're running **Windows** on your laptop, follow [these instructions](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md) to write the image. **Make sure to extract the compressed image file first**.
+If you're running Windows on your laptop, follow [these instructions](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md) to write the image. **Make sure to extract the compressed image file first**.
 
-#### Writing Image From Linux or OSX
+#### Writing Image From Linux or macOS
 
-If you use **Linux** or OSX**, there's a [writeimage.sh](https://raw.githubusercontent.com/qtoggle/qtoggleos/master/writeimage.sh) script that will do everything for you, including the optional setup of a wireless network connection and setting a static IP address.
+If you use Linux or macOS, there's a [writeimage.sh](https://raw.githubusercontent.com/qtoggle/qtoggleos/master/writeimage.sh) script that will do everything for you, including the optional setup of a wireless network connection and setting a static IP address.
 
 First, download the script on your laptop:
 
@@ -67,8 +67,9 @@ Then run the script as follows (replacing the arguments with appropriate values)
 
     $ sudo ./writeimage.sh -d /dev/mmcblk0 -i /path/to/qtoggleos-raspberrypi<gen>-<version>.img.xz
 
-    **note 1**: specify the device path to the disk and not to some partition (e.g. `/dev/mmcblk0` instead of `/dev/mmcblk0p1`)
-    **note 2**: the `writeimage.sh` script will decompress the downloaded OS image for you
+**note 1**: specify the device path to the disk and not to some partition (e.g. `/dev/mmcblk0` instead of `/dev/mmcblk0p1`)
+
+**note 2**: the `writeimage.sh` script will decompress the downloaded OS image for you
 
 You can preconfigure a wireless network connection, when using the `writeimage.sh` script:
 
@@ -76,9 +77,9 @@ You can preconfigure a wireless network connection, when using the `writeimage.s
 
 If you prefer a static IP instead of DHCP, just run the script as follows (replacing the values with your own):
 
-    $ sudo ./writeimage.sh -d /dev/mmcblk0 -i /path/to/qtoggleos-raspberrypi<gen>-<version>.img.xz -s "192.168.1.101/24:192.168.1.1:8.8.8.8"
+    $ sudo ./writeimage.sh -d /dev/mmcblk0 -i /path/to/qtoggleos-raspberrypi<gen>-<version>.img.xz -s '192.168.1.101/24:192.168.1.1:8.8.8.8'
 
-Any other image writing method should work, including using the Unix `dd` command.
+In fact, any other image writing method should work, including using the Unix `dd` command. You can even use [Etcher](https://www.balena.io/etcher/) which is available for Linux and OSX, if you prefer a friendly user interface.
 
 ### Initial Boot
 
