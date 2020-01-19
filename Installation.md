@@ -33,7 +33,7 @@ Choose the *Latest release*, unless you know what you're doing. At the end of th
 
     qtoggleos-raspberrypi<generation>-<version>.img.xz
 
-The missing *generation* refers to the first generation. *It is important to choose the correct image for your board, otherwise it won't boot*. The following table indicates model - generation correspondence:
+The missing *generation* refers to the first generation. **It is important to choose the correct image for your board, otherwise it won't boot**. The following table indicates model - generation correspondence:
 
 | Model                         | Generation   |
 |-------------------------------|--------------|
@@ -50,6 +50,35 @@ The missing *generation* refers to the first generation. *It is important to cho
 | Raspberry Pi 3 A              | Generation 3 |
 | Raspberry Pi Compute Module 3 | Generation 3 |
 | Raspberry Pi 4                | Generation 4 |    
+
+##### Writing Image From Windows
+
+If you're running **Windows** on your laptop, follow [these instructions](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md) to write the image. **Make sure to extract the compressed image file first**.
+
+##### Writing Image From Linux or OSX
+
+If you use **Linux** or OSX**, there's a [writeimage.sh](https://raw.githubusercontent.com/qtoggle/qtoggleos/master/writeimage.sh) script that will do everything for you, including the optional setup of a wireless network connection and setting a static IP address.
+
+First, download the script on your laptop:
+
+    $ curl https://raw.githubusercontent.com/qtoggle/qtoggleos/master/writeimage.sh -o writeimage.sh
+
+Then run the script as follows (replacing the arguments with appropriate values):
+
+    $ sudo ./writeimage.sh -d /dev/mmcblk0 -i /path/to/qtoggleos-raspberrypi<gen>-<version>.img.xz
+
+    **note 1**: specify the device path to the disk and not to some partition (e.g. `/dev/mmcblk0` instead of `/dev/mmcblk0p1`)
+    **note 2**: the `writeimage.sh` script will decompress the downloaded OS image for you
+
+You can preconfigure a wireless network connection, when using the `writeimage.sh` script:
+
+    $ sudo ./writeimage.sh -d /dev/mmcblk0 -i /path/to/qtoggleos-raspberrypi<gen>-<version>.img.xz -n 'yournet:yourkey'
+
+If you prefer a static IP instead of DHCP, just run the script as follows (replacing the values with your own):
+
+    $ sudo ./writeimage.sh -d /dev/mmcblk0 -i /path/to/qtoggleos-raspberrypi<gen>-<version>.img.xz -s "192.168.1.101/24:192.168.1.1:8.8.8.8"
+
+Any other image writing method should work, including using the Unix `dd` command.
 
 ### Initial Boot
 
