@@ -1,3 +1,10 @@
+Topic
+
+ * [Why HTTPS?](#why-https)
+ * [Requirements](#requirements)
+ * [Configuration](#configuration)
+ * [Remarks](#remarks)
+
 ### Why HTTPS?
 
 The "S" in HTTPS stands for *secure*. HTTPS will ensure:
@@ -61,3 +68,12 @@ You'll need to run the following commands on your qToggleOS device. For that, yo
     }
     ...
     ```
+
+
+### Remarks
+
+If you messed up the HTTPS certificates configuration and you want to start over, simply do a:
+
+    # rm -r /var/lib/dehydrated
+
+You may also want to check out the thingOS wiki page on [HTTPS](https://github.com/ccrisan/thingos/wiki/HTTPS).
