@@ -31,17 +31,19 @@ You'll need to run the following commands on your qToggleOS device. For that, yo
 
         # service qtoggleserver stop
 
-2. Create the `/data/etc/ssl` directory, where you should place the following two text files:
+2. Create the `/data/etc/ssl` directory:
 
-     * [`/data/etc/ssl/domain`](https://github.com/ccrisan/thingos/wiki/ssl-domain), containing your fully qualified domain name (e.g. `john-doe.duckdns.org`):
+        # mkdir -p /data/etc/ssl
 
-            # echo "john-doe.duckdns.org" > /data/etc/ssl/domain
+3. Create the [`/data/etc/ssl/domain`](https://github.com/ccrisan/thingos/wiki/ssl-domain) file, containing your fully qualified domain name (e.g. `john-doe.duckdns.org`):
 
-     * [`/data/etc/ssl/email`](https://github.com/ccrisan/thingos/wiki/ssl-email), containing your email address
+        # echo "john-doe.duckdns.org" > /data/etc/ssl/domain
 
-            # echo "john.doe@example.com" > /data/etc/ssl/email
+4. Create the [`/data/etc/ssl/email`](https://github.com/ccrisan/thingos/wiki/ssl-email) file, containing your email address:
 
-3. Register your domain with Let's Encrypt (make sure to read the terms first):
+        # echo "john.doe@example.com" > /data/etc/ssl/email
+
+5. Register your domain with Let's Encrypt (make sure to read the terms first):
 
         # dehydrated-wrapper --register --accept-terms
     
@@ -50,7 +52,7 @@ You'll need to run the following commands on your qToggleOS device. For that, yo
         # ls /var/lib/dehydrated/accounts
         abcdefgh1234567890abcdefgh1234567890abcdefgh1234567890abcdefgh1/
 
-4. Obtain the certificates for the first time:
+6. Obtain the certificates for the first time:
 
         # dehydrated-wrapper -c
     
@@ -59,7 +61,7 @@ You'll need to run the following commands on your qToggleOS device. For that, yo
         # ls /data/etc/ssl/*.pem
         /data/etc/ssl/cert.pem     /data/etc/ssl/privkey.pem
 
-5. Configure your qToggleServer to use the certificates for HTTPS:
+7. Configure your qToggleServer to use the certificates for HTTPS:
 
     ##### `/data/etc/qtoggleserver.conf:`
     ``` javascript
