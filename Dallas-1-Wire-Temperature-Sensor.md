@@ -30,7 +30,7 @@ This page will help you install and use a Dallas 1-wire temperature sensor (typi
 * You should see the detected devices in `/sys/bus/w1/devices`:
 
         # ls /sys/bus/w1/devices/
-        28-00000b247706 w1_bus_master1
+        28-00000deadbee w1_bus_master1
 
 * Make sure the modules `w1-gpio` and `w1-thermo` are loaded:
 
