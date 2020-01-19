@@ -1,6 +1,6 @@
 Topics
 
- * [What's Dynamic DNS?](#what-s-dynamic-dns)
+ * [What's Dynamic DNS?](#whats-dynamic-dns)
  * [Obtaining A Domain Name](#obtaining-a-domain-name)
 
 ### What's Dynamic DNS?
