@@ -76,6 +76,14 @@ You'll need to run the following commands on your qToggleOS device. For that, yo
     ...
     ```
 
+8. Start the `qtoggleserver` service:
+
+        # service qtoggleserver start
+
+    Alternatively, reboot the entire device:
+
+        # reboot
+
 
 ### Remarks
 
