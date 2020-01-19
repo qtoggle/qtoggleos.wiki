@@ -49,15 +49,15 @@ You'll need to run the following commands on your qToggleOS device. For that, yo
 
 5. Configure your qToggleServer to use the certificates for HTTPS:
 
-        ##### `/data/etc/qtoggleserver.conf:`
-        ``` javascript
-        ...
-        server = {
-            port = 443
-            https = {
-                cert_file = "/data/etc/ssl/cert.pem"
-                key_file = "/data/etc/ssl/privkey.pem"
-            }
+    ##### `/data/etc/qtoggleserver.conf:`
+    ``` javascript
+    ...
+    server = {
+        port = 443
+        https = {
+            cert_file = "/data/etc/ssl/cert.pem"
+            key_file = "/data/etc/ssl/privkey.pem"
         }
-        ...
-        ```
+    }
+    ...
+    ```
