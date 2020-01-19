@@ -9,14 +9,14 @@ Topics
 
 ### Requirements
 
-##### You'll definitely need:
+#### You'll definitely need:
  * a [Raspberry Pi](https://www.raspberrypi.org/products/) board (all models are supported, but generations 3 and 4 are recommended)
  * a micro SD card (the minimum required capacity is 2GB)
  * a power supply unit capable of delivering enough current for your Pi and connected peripherals
  * a laptop or desktop machine equipped with an SD card reader (running the OS of your preference)
  * a properly configured local network
 
-##### You may also need:
+#### You may also need:
  * a case for your Pi
  * WiFi and/or Bluetooth USB adapters, if your Pi board does not come with WiFi/Bluetooth on-board adapter
  * an Ethernet cable, if you plan to connect the Pi to your wired network
@@ -25,7 +25,7 @@ Topics
 
 ### SD Card Preparation
 
-##### Download OS Image
+#### Download OS Image
 
 All versions and variants of the OS images are available for download on the [Releases](https://github.com/qtoggle/qtoggleos/releases) page.
 
@@ -51,11 +51,11 @@ The missing *generation* refers to the first generation. **It is important to ch
 | Raspberry Pi Compute Module 3 | Generation 3 |
 | Raspberry Pi 4                | Generation 4 |    
 
-##### Writing Image From Windows
+#### Writing Image From Windows
 
 If you're running **Windows** on your laptop, follow [these instructions](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md) to write the image. **Make sure to extract the compressed image file first**.
 
-##### Writing Image From Linux or OSX
+#### Writing Image From Linux or OSX
 
 If you use **Linux** or OSX**, there's a [writeimage.sh](https://raw.githubusercontent.com/qtoggle/qtoggleos/master/writeimage.sh) script that will do everything for you, including the optional setup of a wireless network connection and setting a static IP address.
 
