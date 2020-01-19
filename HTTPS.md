@@ -33,8 +33,13 @@ You'll need to run the following commands on your qToggleOS device. For that, yo
 
 2. Create the `/data/etc/ssl` directory, where you should place the following two text files:
 
-     * [`/data/etc/ssl/domain`](https://github.com/ccrisan/thingos/wiki/ssl-domain), containing your fully qualified domain name (e.g. `john-doe.duckdns.org`).
+     * [`/data/etc/ssl/domain`](https://github.com/ccrisan/thingos/wiki/ssl-domain), containing your fully qualified domain name (e.g. `john-doe.duckdns.org`):
+
+        # echo "john-doe.duckdns.org" > /data/etc/ssl/domain
+
      * [`/data/etc/ssl/email`](https://github.com/ccrisan/thingos/wiki/ssl-email), containing your email address
+
+        # echo "john.doe@example.com" > /data/etc/ssl/email
 
 3. Register your domain with Let's Encrypt (make sure to read the terms first):
 
