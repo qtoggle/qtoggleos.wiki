@@ -2,6 +2,10 @@ Topics
 
  * [What's Dynamic DNS?](#whats-dynamic-dns)
  * [Obtaining A Domain Name](#obtaining-a-domain-name)
+ * [Usage](#usage)
+ * [Remarks](#remarks)
+
+---
 
 ### What's Dynamic DNS?
 
@@ -43,3 +47,15 @@ The update URL can be found under Dynamic DNS > Direct URL. Just copy the link a
 For [NoIP](https://www.noip.com/), you'll need your username, password and full domain name to form the following command and add it to [`/data/etc/dyndns-update.sh`](https://github.com/ccrisan/thingos/wiki/dyndns-update.sh):
 
     curl -Ssf "http://<yourusername>:<yourpassword>@dynupdate.no-ip.com/nic/update?hostname=<yourdomain>"
+
+
+### Usage
+
+To use your dynamic DNS domain name, simply point your browser to the given domain name, using `http` or `https`, depending on whether you have configured [[HTTPS]] or not. For example, when using a `DuckDNS` with a subdomain called `john-home` and HTTPS enabled, your URL would be:
+
+    https://john-home.duckdns.org
+
+
+### Remarks
+
+You may also want to check out the thingOS wiki page on [Dynamic DNS](https://github.com/ccrisan/thingos/wiki/Dynamic-DNS).
