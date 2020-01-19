@@ -33,7 +33,7 @@ Choose the *Latest release*, unless you know what you're doing. At the end of th
 
     qtoggleos-raspberrypi<generation>-<version>.img.xz
 
-The missing *generation* refers to the first generation. Fi - generation correspondence:
+The missing *generation* refers to the first generation. *It is important to choose the correct image for your board, otherwise it won't boot*. The following table indicates model - generation correspondence:
 
 | Model                         | Generation   |
 |-------------------------------|--------------|
