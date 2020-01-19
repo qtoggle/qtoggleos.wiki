@@ -25,11 +25,11 @@ See [Partitions](https://github.com/ccrisan/thingos/wiki/Partitions) for more de
 
 There are a few system settings that can and should be adjusted via the web app. Just go to the *Settings* page in the app and you'll notice the following system settings:
 
-##### Device Name
+#### Device Name
 
 The device name plays an important role in a master-slave qToggle setup and also represents the *hostname* of your board on the network. Use simple names made of non-accented letters, numbers and dashes.
 
-##### Administrator/Normal/View-only Password
+#### Administrator/Normal/View-only Password
 
 Every qToggle device has the following roles:
 
@@ -41,19 +41,19 @@ By default, all passwords are empty. It is important to set up strong passwords 
 
 The administrator password is also used when logging in remotely using [SSH](https://github.com/ccrisan/thingos/wiki/SSH) with user `root` or its alias `admin`. This is yet another reason for setting a strong administrator password.
 
-##### System Date/Time
+#### System Date/Time
 
 The system date/time is automatically managed by the OS so you should change it via the app.
 
-##### Timezone
+#### Timezone
 
 Choose the correct timezone of your device, so that the local time is used when writing time-based automation rules.
 
-##### WiFi Configuration
+#### WiFi Configuration
 
 Since you're already viewing the app *Settings* page, your qToggleOS device has network access, whether wired or wireless. Nevertheless, you can change or remove your WiFi network name and password using this field. Be sure to enter data correctly so that you don't break the device's network access.
 
-##### IP Configuration
+#### IP Configuration
 
 Since you're already viewing the app *Settings* page, your qToggleOS device has a working IP configuration. You may want though to set up a static IP using this field. Be sure to enter data correctly so that you don't break the device's network access.
 
