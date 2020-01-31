@@ -23,6 +23,7 @@ Topics
  * an HDMI monitor and a keyboard, in case you must do some troubleshooting in the absence of a network connection
  * various peripherals, such as sensors and GPIO expansion boards, that you may wish to use
 
+
 ### SD Card Preparation
 
 #### Download OS Image
@@ -55,7 +56,7 @@ The missing *generation* refers to the first generation. **It is important to ch
 
 If you're running Windows on your laptop, follow [these instructions](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md) to write the image, but **make sure to extract the compressed image file first**.
 
-#### Writing Image From Linux or macOS
+#### Writing Image From Linux Or macOS
 
 If you use Linux or macOS, there's a [writeimage.sh](https://raw.githubusercontent.com/qtoggle/qtoggleos/master/writeimage.sh) script that will do everything for you, including the optional setup of a wireless network connection and setting a static IP address.
 
@@ -81,7 +82,25 @@ If you prefer a static IP instead of DHCP, just run the script as follows (repla
 
 In fact, any other image writing method should work, including using the Unix `dd` command. You can even use [Etcher](https://www.balena.io/etcher/) which is available for Linux and macOS, if you prefer a friendly user interface.
 
+
 ### Initial Boot
+
+#### Setup Tasks
+
+When booting qToggleOS for the first time, it will perform a few setup tasks before being ready for use, which may take up to 2 minutes (further boots will take no more than 20 - 30 seconds). These tasks include:
+
+ * creating and formatting the data partition on the entire remaining SD card space
+ * generating [SSH](https://github.com/ccrisan/thingos/wiki/SSH) host keys
+ * preparing the configuration for various services
+
+#### Accessing The Web App
+
+To access the qToggleServer [web app](https://github.com/qtoggle/qtoggleserver/wiki/Web-App), you'll have to point your browser to the IP address of your Raspberry Pi board. You can find your board's IP address by:
+
+ * scanning your local network using smart phone apps such as [Fing](https://www.fing.com/)
+ * looking through your router's DHCP leases for a hostname of the form `qtos-XXXXXXXX`
+ * using a static IP address at [SD Card Preparation](#sd-card-preparation) step
+ * connecting an HDMI display to your board and looking for the IP address in the displayed boot log
 
 ### Troubleshooting
 
