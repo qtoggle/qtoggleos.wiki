@@ -2,7 +2,7 @@ Topics
 
  * [Requirements](#requirements)
  * [SD Card Preparation](#sd-card-preparation)
- * [Initial Boot](#initial-boot)
+ * [First Boot](#first-boot)
  * [Troubleshooting](#troubleshooting)
 
 ---
@@ -83,9 +83,9 @@ If you prefer a static IP instead of DHCP, just run the script as follows (repla
 In fact, any other image writing method should work, including using the Unix `dd` command. You can even use [Etcher](https://www.balena.io/etcher/) which is available for Linux and macOS, if you prefer a friendly user interface.
 
 
-### Initial Boot
+### First Boot
 
-#### Setup Tasks
+#### Initial Setup Routine
 
 When booting qToggleOS for the first time, it will perform a few setup tasks before being ready for use, which may take up to 2 minutes (further boots will take no more than 20 - 30 seconds). These tasks include:
 
@@ -101,6 +101,12 @@ To access the qToggleServer [web app](https://github.com/qtoggle/qtoggleserver/w
  * looking through your router's DHCP leases for a hostname of the form `qtos-XXXXXXXX`
  * using a static IP address at [SD Card Preparation](#sd-card-preparation) step
  * connecting an HDMI display to your board and looking for the IP address in the displayed boot log
+
+Use `admin` and empty password when prompted for login. You can use any recent version of mobile or desktop based browsers to access the web app.
+
+#### Next Steps
+
+After making sure that you can access and log into the web app, you should proceed with [configuring](https://github.com/qtoggle/qtoggleos/wiki/Configuration) your qToggleOS system.
 
 ### Troubleshooting
 
