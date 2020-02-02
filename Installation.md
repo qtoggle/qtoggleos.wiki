@@ -126,4 +126,13 @@ The system will reboot whenever something goes wrong (i.e. disconnected from net
 The majority of reboot loops are caused by improperly configured network connections. Double check your:
  * WiFi network name and password, if you're using WiFi
  * wired network connection, if you're connected to your wired network
+ * DHCP service (usually on your router)
  * static IP configuration, if you're using one
+
+#### I Can't Find The IP Address
+
+If you're using smartphone apps like Fing to identify devices on your network, make sure the phone is actually connected to your WiFi network.
+
+Connecting a display to your Pi will show the boot log, which prints the IP address(es) of your board.
+
+When using DHCP, your DHCP service (usually your router) will show leases (IP addresses) allocated to various devices on your network. Look for a device named something like `qtos-XXXXXXXX`.
