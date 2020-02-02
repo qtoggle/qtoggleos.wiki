@@ -110,3 +110,11 @@ After making sure that you can access and log into the web app, you should proce
 
 ### Troubleshooting
 
+Most booting issues can be identified by attaching a display to the Raspberry Pi board and reading the boot log. When the display is not an option, you can insert the SD card into your laptop and inspect the `/log/boot.log` file on your *data* partition (you'll need Linux to read that, though).
+
+#### System Won't Boot
+
+Make sure:
+ * you have [downloaded](https://github.com/qtoggle/qtoggleos/wiki/Installation#download-os-image) the correct OS image for your board (double check your board model and the table above)
+ * you have decompressed the image file, if you're not using `writeimage.sh` (the file should have a `.img` extension)
+ * the SD card you're using actually works and is compatible with your Raspberry Pi (see if Raspbian boots from it)
