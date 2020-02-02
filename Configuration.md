@@ -4,6 +4,7 @@
 
 ---
 
+
 ## qtoggleserver.conf
 
 qToggleServer is configured via the [`qtoggleserver.conf`](https://github.com/qtoggle/qtoggleserver/wiki/qtoggleserver.conf) file that lives in `/data/etc`. At first boot it is copied from `/etc/qtoggleserver.conf` which is a system-provided default configuration.
@@ -18,6 +19,7 @@ To edit the configuration file you can:
  * insert the SD card into your Linux laptop and edit the `/etc/qtoggleserver.conf` file on the data partition
 
 See [Partitions](https://github.com/ccrisan/thingos/wiki/Partitions) for more details on the partitions layout.
+
 
 ## System Settings
 
@@ -54,6 +56,7 @@ Since you're already viewing the app *Settings* page, your qToggleOS device has 
 #### IP Configuration
 
 Since you're already viewing the app *Settings* page, your qToggleOS device has a working IP configuration. You may want though to set up a static IP using this field. Be sure to enter data correctly so that you don't break the device's network access.
+
 
 ## OS Configuration
 
