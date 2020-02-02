@@ -1,5 +1,10 @@
 This page will help you install and use a Dallas 1-wire temperature sensor (typically a `DS18B20`) with qToggleOS.
 
+* [Instructions](#instructions)
+* [Troubleshooting](#troubleshooting)
+
+--
+
 ## Instructions
 
 1. Connect your Dallas sensor to the Raspberry Pi board, on a GPIO of your preferenc (use GPIO4 if in doubt).
