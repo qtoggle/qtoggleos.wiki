@@ -5,6 +5,7 @@
 
 ---
 
+
 ## Requirements
 
 #### You'll definitely need:
@@ -105,6 +106,7 @@ Use `admin` and empty password when prompted for login. You can use any recent v
 #### Next Steps
 
 After making sure that you can access and log into the web app, you should proceed with [configuring](https://github.com/qtoggle/qtoggleos/wiki/Configuration) your qToggleOS system.
+
 
 ## Troubleshooting
 
