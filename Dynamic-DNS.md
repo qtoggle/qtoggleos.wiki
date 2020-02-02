@@ -1,5 +1,3 @@
-Topics
-
  * [What's Dynamic DNS?](#whats-dynamic-dns)
  * [Obtaining A Domain Name](#obtaining-a-domain-name)
  * [Usage](#usage)
@@ -7,7 +5,8 @@ Topics
 
 ---
 
-### What's Dynamic DNS?
+
+## What's Dynamic DNS?
 
 In a nutshell, dynamic DNS allows you to access your device from the Internet even if your IP address changes from time to time.
 
@@ -18,7 +17,7 @@ Unfortunately, a DNS domain name is not enough for you to access the device that
  * a port forwarding rule set up on your router that forwards incoming traffic on port `80` (`443` if you use [[HTTPS]]) to your device
 
 
-### Obtaining A Domain Name
+## Obtaining A Domain Name
 
 If you don't already have a dynamic DNS domain name in place, you have a few options to get one.
 
@@ -49,7 +48,7 @@ For [NoIP](https://www.noip.com/), you'll need your username, password and full 
     curl -Ssf "http://<yourusername>:<yourpassword>@dynupdate.no-ip.com/nic/update?hostname=<yourdomain>"
 
 
-### Usage
+## Usage
 
 To use your dynamic DNS domain name, simply point your browser to the given domain name, using `http` or `https`, depending on whether you have configured [[HTTPS]] or not.
 
@@ -58,6 +57,6 @@ For example, when using a `DuckDNS` with a subdomain called `john-home` and HTTP
     https://john-home.duckdns.org
 
 
-### Remarks
+## Remarks
 
 You may also want to check out the thingOS wiki page on [Dynamic DNS](https://github.com/ccrisan/thingos/wiki/Dynamic-DNS).
