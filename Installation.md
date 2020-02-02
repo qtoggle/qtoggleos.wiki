@@ -7,7 +7,7 @@ Topics
 
 ---
 
-### Requirements
+## Requirements
 
 #### You'll definitely need:
  * a [Raspberry Pi](https://www.raspberrypi.org/products/) board (all models are supported, but generations 3 and 4 are recommended)
@@ -24,7 +24,7 @@ Topics
  * various peripherals, such as sensors and GPIO expansion boards, that you may wish to use
 
 
-### SD Card Preparation
+## SD Card Preparation
 
 #### Download OS Image
 
@@ -83,7 +83,7 @@ If you prefer a static IP instead of DHCP, just run the script as follows (repla
 In fact, any other image writing method should work, including using the Unix `dd` command. You can even use [Etcher](https://www.balena.io/etcher/) which is available for Linux and macOS, if you prefer a friendly user interface.
 
 
-### First Boot
+## First Boot
 
 #### Initial Setup Routine
 
@@ -108,7 +108,7 @@ Use `admin` and empty password when prompted for login. You can use any recent v
 
 After making sure that you can access and log into the web app, you should proceed with [configuring](https://github.com/qtoggle/qtoggleos/wiki/Configuration) your qToggleOS system.
 
-### Troubleshooting
+## Troubleshooting
 
 Most booting issues can be identified by attaching a display to the Raspberry Pi board and reading the boot log. When the display is not an option, you can insert the SD card into your laptop and inspect the `/log/boot.log` file on your *data* partition (you'll need Linux to read that, though).
 
