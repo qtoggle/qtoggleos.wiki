@@ -116,5 +116,14 @@ Most booting issues can be identified by attaching a display to the Raspberry Pi
 
 Make sure:
  * you have [downloaded](https://github.com/qtoggle/qtoggleos/wiki/Installation#download-os-image) the correct OS image for your board (double check your board model and the table above)
- * you have decompressed the image file, if you're not using `writeimage.sh` (the file should have a `.img` extension)
+ * you have decompressed the image file, if you're not using `writeimage.sh` (the file should have `.img` extension)
  * the SD card you're using actually works and is compatible with your Raspberry Pi (see if Raspbian boots from it)
+
+#### System Continuously Rebooting
+
+The system will reboot whenever something goes wrong (i.e. disconnected from network, software hangs or kernel crashes). This is accomplished using the hardware watchdog as well as software watch scripts.
+
+The majority of reboot loops are caused by improperly configured network connections. Double check your:
+ * WiFi network name and password, if you're using WiFi
+ * wired network connection, if you're connected to your wired network
+ * static IP configuration, if you're using one
