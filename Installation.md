@@ -1,5 +1,3 @@
-Contents
-
  * [Requirements](#requirements)
  * [SD Card Preparation](#sd-card-preparation)
  * [First Boot](#first-boot)
