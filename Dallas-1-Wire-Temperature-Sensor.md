@@ -1,9 +1,14 @@
-This page will help you install and use a Dallas 1-wire temperature sensor (typically a `DS18B20`) with qToggleOS.
-
+* [About](#about)
 * [Instructions](#instructions)
 * [Troubleshooting](#troubleshooting)
 
 ---
+
+
+## About
+
+This page will help you install and use a Dallas 1-wire temperature sensor (typically a `DS18B20`) with qToggleOS.
+
 
 ## Instructions
 
@@ -43,6 +48,5 @@ This page will help you install and use a Dallas 1-wire temperature sensor (typi
         w1_therm               16384  0 
         w1_gpio                16384  0 
         wire                   40960  2 w1_therm,w1_gpio
-
 
 * Make sure your sensor is properly connected and has the needed resistor between Data and VCC pins.
