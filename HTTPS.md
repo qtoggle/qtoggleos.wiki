@@ -1,11 +1,12 @@
-Topic
-
  * [Why HTTPS?](#why-https)
  * [Requirements](#requirements)
  * [Configuration](#configuration)
  * [Remarks](#remarks)
 
-### Why HTTPS?
+---
+
+
+## Why HTTPS?
 
 The "S" in HTTPS stands for *secure*. HTTPS will ensure:
  * an end-to-end encrypted traffic, meaning that no one can read the data exchanged between the web app that runs on your mobile phone (or laptop) and your qToggleOS device that lives inside your home
@@ -14,7 +15,7 @@ The "S" in HTTPS stands for *secure*. HTTPS will ensure:
 This page will help you set up HTTPS with certificates issued by the free [Let's Encrypt](https://letsencrypt.org/) authority.
 
 
-### Requirements
+## Requirements
 
 Before proceeding, make sure you have:
 
@@ -23,7 +24,7 @@ Before proceeding, make sure you have:
  * An email address that you can supply when registering your domain with Let's Encrypt (it won't be used to spam you).
 
 
-### Configuration
+## Configuration
 
 You'll need to run the following commands on your qToggleOS device. For that, you'll have to log in remotely to your device via [SSH](https://github.com/ccrisan/thingos/wiki/SSH).
 
@@ -85,7 +86,7 @@ You'll need to run the following commands on your qToggleOS device. For that, yo
         # reboot
 
 
-### Remarks
+## Remarks
 
 If you messed up the HTTPS certificates configuration and you want to start over, simply do a:
 
