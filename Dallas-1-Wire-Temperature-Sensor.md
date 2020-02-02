@@ -3,7 +3,7 @@ This page will help you install and use a Dallas 1-wire temperature sensor (typi
 * [Instructions](#instructions)
 * [Troubleshooting](#troubleshooting)
 
---
+---
 
 ## Instructions
 
