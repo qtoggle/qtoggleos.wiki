@@ -6,7 +6,7 @@ Topics
 
 ---
 
-### qtoggleserver.conf
+## qtoggleserver.conf
 
 qToggleServer is configured via the [`qtoggleserver.conf`](https://github.com/qtoggle/qtoggleserver/wiki/qtoggleserver.conf) file that lives in `/data/etc`. At first boot it is copied from `/etc/qtoggleserver.conf` which is a system-provided default configuration.
 
@@ -21,7 +21,7 @@ To edit the configuration file you can:
 
 See [Partitions](https://github.com/ccrisan/thingos/wiki/Partitions) for more details on the partitions layout.
 
-### System Settings
+## System Settings
 
 There are a few system settings that can and should be adjusted via the web app. Just go to the *Settings* page in the app and you'll notice the following system settings:
 
@@ -57,7 +57,7 @@ Since you're already viewing the app *Settings* page, your qToggleOS device has 
 
 Since you're already viewing the app *Settings* page, your qToggleOS device has a working IP configuration. You may want though to set up a static IP using this field. Be sure to enter data correctly so that you don't break the device's network access.
 
-### OS Configuration
+## OS Configuration
 
 qToggleOS is based on [thingOS](https://github.com/ccrisan/thingos) so you'll find a lot of operating system-related information by reading the [thingOS wiki](https://github.com/ccrisan/thingos/wiki).
 
