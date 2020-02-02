@@ -1,4 +1,4 @@
- * [What's Dynamic DNS?](#whats-dynamic-dns)
+ * [What Is Dynamic DNS?](#what-is-dynamic-dns)
  * [Obtaining A Domain Name](#obtaining-a-domain-name)
  * [Usage](#usage)
  * [Remarks](#remarks)
@@ -6,7 +6,7 @@
 ---
 
 
-## What's Dynamic DNS?
+## What Is Dynamic DNS?
 
 In a nutshell, dynamic DNS allows you to access your device from the Internet even if your IP address changes from time to time.
 
