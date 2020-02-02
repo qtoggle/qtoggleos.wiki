@@ -1,5 +1,3 @@
-Topics
-
  * [qtoggleserver.conf](#qtoggleserver-conf)
  * [System Settings](#system-settings)
  * [OS Configuration](#os-configuration)
