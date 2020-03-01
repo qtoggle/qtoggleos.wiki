@@ -3,6 +3,6 @@
 * [[Configuration]]
     * [[Dynamic DNS]]
     * [[HTTPS]]
-* [[Specific Setup Instructions]]
+* [[Common Use Cases]]
 * [[Troubleshooting]]
 * [[Development]]
