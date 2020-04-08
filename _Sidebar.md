@@ -8,6 +8,4 @@
 
 #### [[Common Use Cases]]
 
-#### [[Troubleshooting]]
-
 #### [[Development]]
