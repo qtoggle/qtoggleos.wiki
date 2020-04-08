@@ -1,5 +1,6 @@
  * [qtoggleserver.conf](#qtoggleserver-conf)
  * [System Settings](#system-settings)
+ * [Installing Add-ons](#installing-add-ons)
  * [OS Configuration](#os-configuration)
 
 ---
@@ -56,6 +57,21 @@ Since you're already viewing the app *Settings* page, your qToggleOS device has 
 #### IP Configuration
 
 Since you're already viewing the app *Settings* page, your qToggleOS device has a working IP configuration. You may want though to set up a static IP using this field. Be sure to enter data correctly so that you don't break the device's network access.
+
+
+## Installing Add-ons
+
+[Add-ons](https://github.com/qtoggle/qtoggleserver/wiki/Add-ons) are Python packages that can be installed along with qToggleServer to extend its functionality.
+
+Installing add-ons is just like installing any other Python package, using the `pip` command. You'll first need to log in remotely to your Raspberry Pi using [SSH](https://github.com/ccrisan/thingos/wiki/SSH). Use `admin` (or `root`) with your configured admin password as credentials.
+
+Once logged in, you can install your desired packages by running:
+
+    # pip install <package>
+
+After installation completes, follow the add-on instructions to enable and configure it in [qtoggleserver.conf](#qtoggleserver.conf) and restart qToggleServer:
+
+    # service qtoggleserver restart
 
 
 ## OS Configuration
