@@ -42,21 +42,17 @@ By default, all passwords are empty. It is important to set up strong passwords 
 
 The administrator password is also used when logging in remotely using [SSH](https://github.com/ccrisan/thingos/wiki/SSH) with user `root` or its alias `admin`. This is yet another reason for setting a strong administrator password.
 
-#### System Date/Time
-
-The system date/time is automatically managed by the OS so you should change it via the app.
-
 #### Timezone
 
 Choose the correct timezone of your device, so that the local time is used when writing time-based automation rules.
 
-#### WiFi Configuration
+#### Wi-Fi Configuration
 
-Since you're already viewing the app *Settings* page, your qToggleOS device has network access, whether wired or wireless. Nevertheless, you can change or remove your WiFi network name and password using this field. Be sure to enter data correctly so that you don't break the device's network access.
+Since you're already viewing the app *Settings* page, your qToggleOS device has network access, whether wired or wireless. Nevertheless, you can view or change your WiFi configuration using these fields. Device will reboot/reconnect soon after changes are applied. Be sure to enter data correctly so that you don't break the device's network access.
 
 #### IP Configuration
 
-Since you're already viewing the app *Settings* page, your qToggleOS device has a working IP configuration. You may want though to set up a static IP using this field. Be sure to enter data correctly so that you don't break the device's network access.
+Since you're already viewing the app *Settings* page, your qToggleOS device has a working IP configuration. You may want though to set up a manual IP configuration using these fields. Device will reboot/reconnect soon after changes are applied. Be sure to enter data correctly so that you don't break the device's network access.
 
 
 ## Installing Add-ons
