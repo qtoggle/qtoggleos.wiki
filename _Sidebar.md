@@ -6,6 +6,6 @@
  * [[Dynamic DNS]]
  * [[HTTPS]]
 
-#### [[Common Use Cases]]
+#### [[Common Peripherals]]
 
 #### [[Development]]
