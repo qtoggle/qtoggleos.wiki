@@ -34,7 +34,7 @@ This page will help you install and use a Dallas 1-wire temperature sensor (typi
 
         # pip install qtoggleserver-dallastemp
 
-    See [Installing Add-ons](https://github.com/qtoggle/qtoggleos/wiki/Configuration#installing-add-ons) if you're not sure how to do this.
+    See [[Installing Add-ons]] if you're not sure how to do this.
 
 6. Follow the instructions from [qtoggleserver-dallastemp](https://github.com/qtoggle/qtoggleserver-dallastemp) to install and configure the add-on.
 
