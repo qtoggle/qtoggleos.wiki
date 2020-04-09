@@ -5,6 +5,7 @@
 #### [[Configuration]]
  * [[Dynamic DNS]]
  * [[HTTPS]]
+ * [[Installing Add-ons]]
 
 #### [[Common Peripherals]]
 
