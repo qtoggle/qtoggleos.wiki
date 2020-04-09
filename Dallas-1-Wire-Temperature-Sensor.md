@@ -30,13 +30,20 @@ This page will help you install and use a Dallas 1-wire temperature sensor (typi
         # ls -1 /sys/bus/w1/devices/*/w1_slave | grep -oE '28-[^/]+'
         28-00000deadbee
 
-5. Follow the instructions from [qtoggleserver-dallastemp](https://github.com/qtoggle/qtoggleserver-dallastemp) to install and add support for Dallas temperature sensors to your qToggleServer.
+5. Install the `qtoggleserver-dallastemp` add-on:
 
-6. Restart qToggleServer:
+        # pip install qtoggleserver-dallastemp
+
+    See [Installing Add-ons](https://github.com/qtoggle/qtoggleos/wiki/Configuration#installing-add-ons) if you're not sure how to do this.
+
+6. Follow the instructions from [qtoggleserver-dallastemp](https://github.com/qtoggle/qtoggleserver-dallastemp) to install and configure the add-on.
+
+7. Restart qToggleServer:
 
         # service qtoggleserver restart
 
     The temperature port should show up in your qToggleServer.
+
 
 ## Troubleshooting
 
