@@ -2,7 +2,7 @@
 
 qToggleOS is a lightweight OS that transforms a Raspberry Pi board into a [qToggle](https://github.com/qtoggle/docs) device.
 
-qToggleOS is based on [thingOS](https://github.com/ccrisan/thingos), and runs [qToggleServer](https://github.com/qtoggle/qtoggleserver).
+qToggleOS is based on [thingOS](https://github.com/ccrisan/thingos) and runs [qToggleServer](https://github.com/qtoggle/qtoggleserver).
 
 ## Installation
 
