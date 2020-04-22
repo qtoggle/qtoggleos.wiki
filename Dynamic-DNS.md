@@ -14,7 +14,7 @@ A DNS domain name refers to (in this context) the dotted address that you type i
 
 Unfortunately, a DNS domain name is not enough for you to access the device that lives inside your local network from the Internet. You'll also need to make sure you have:
  * a *public* (aka routable) IP address, whether static or dynamic
- * a port forwarding rule set up on your router that forwards incoming traffic on port `80` (`443` if you use [[HTTPS]]) to your device
+ * a port forwarding rule set up on your router that forwards incoming traffic on port `80` (and also `443` if you use [[HTTPS]]) to your device
 
 
 ## Obtaining A Domain Name
