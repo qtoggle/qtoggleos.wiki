@@ -94,7 +94,7 @@ When booting qToggleOS for the first time, it will perform a few setup tasks bef
 
 #### Accessing The Web App
 
-To access the qToggleServer [web app](https://github.com/qtoggle/qtoggleserver/wiki/Web-App), you'll have to point your browser to the IP address of your Raspberry Pi board. You can find your board's IP address by:
+To access the qToggleServer [web app](https://github.com/qtoggle/qtoggleserver/wiki/Web-App), you'll have to point your browser to the IP address of your Raspberry Pi board (on default HTTP port 80). You can find your board's IP address by:
 
  * scanning your local network using smart phone apps such as [Fing](https://www.fing.com/)
  * looking through your router's DHCP leases for a hostname of the form `qtos-XXXXXXXX`
