@@ -21,6 +21,17 @@ To edit the configuration file you can:
 See [Partitions](https://github.com/ccrisan/thingos/wiki/Partitions) for more details on the partitions layout.
 
 
+#### Persistence Driver
+
+qToggleOS can store data using one of the various available persistence drivers, which correspond to different underlying technologies, ranging from simple JSON files to database servers. Choosing one particular persistence driver is an important matter and should be done based on the way your qToggleOS setup will be used.
+
+One important thing to note is that while a plain qToggleServer installation will use the JSON driver by default, a freshly installed qToggleOS is configured to use UnQLite, which should be a good choice for the majority of users.
+
+See the [Select Persistence Driver](https://github.com/qtoggle/qtoggleserver/wiki/Select-Persistence-Driver) page for details on available drivers and reasons to choose one or another.
+
+After choosing your desired driver, use the [[`qtoggleserver.conf`|qtoggleserver.conf#persistdriver]] reference to actually configure the persistence driver in your `qtoggleserver.conf`.
+
+
 ## System Settings
 
 There are a few system settings that can and should be adjusted via the web app. Just go to the *Settings* page in the app and you'll notice the following system settings:
