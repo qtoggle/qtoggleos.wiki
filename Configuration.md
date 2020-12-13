@@ -29,7 +29,7 @@ One important thing to note is that while a plain qToggleServer installation wil
 
 See the [Select Persistence Driver](https://github.com/qtoggle/qtoggleserver/wiki/Select-Persistence-Driver) page for details on available drivers and reasons to choose one or another.
 
-After choosing your desired driver, use the [[`qtoggleserver.conf`|qtoggleserver.conf#persistdriver]] reference to actually configure the persistence driver in your `qtoggleserver.conf`.
+After choosing your desired driver, use the [`qtoggleserver.conf`](https://github.com/qtoggle/qtoggleserver/wiki/qtoggleserver.conf#persistdriver) reference to actually configure the persistence driver in your `qtoggleserver.conf`.
 
 
 ## System Settings
