@@ -25,7 +25,7 @@ See [Partitions](https://github.com/ccrisan/thingos/wiki/Partitions) for more de
 
 qToggleOS can store data using one of the various available persistence drivers, which correspond to different underlying technologies, ranging from simple JSON files to database servers. Choosing one particular persistence driver is an important matter and should be done based on the way your qToggleOS setup will be used.
 
-One important thing to note is that while a plain qToggleServer installation will use the JSON driver by default, a freshly installed qToggleOS is configured to use PostgreSQL, which offers all possible functionalities.
+One important thing to note is that while a plain qToggleServer installation will use the JSON driver by default, a freshly installed qToggleOS is configured to use PostgreSQL, which offers all possible functionalities (except for Raspberry Pi 1st generation and Zero, where Redis is used by default).
 
 See the [Select Persistence Driver](https://github.com/qtoggle/qtoggleserver/wiki/Select-Persistence-Driver) page for details on available drivers and reasons to choose one or another.
 
