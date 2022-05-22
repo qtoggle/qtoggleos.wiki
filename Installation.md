@@ -20,7 +20,7 @@
  * Wi-Fi and/or Bluetooth USB adapters, if your Pi board does not come with Wi-Fi/Bluetooth on-board adapter
  * an Ethernet cable, if you plan to connect the Pi to your wired network
  * an HDMI monitor and a keyboard, in case you must do some troubleshooting in the absence of a network connection
- * various peripherals, such as sensors and GPIO expansion boards, that you may wish to use
+ * various peripherals, such as USB adapters, sensors and GPIO expansion boards that you may wish to use
 
 
 ## SD Card Preparation
@@ -49,6 +49,7 @@ The missing *generation* refers to the first generation. **It is important to ch
 | Raspberry Pi 3 B+             | Generation 3 |
 | Raspberry Pi 3 A              | Generation 3 |
 | Raspberry Pi Compute Module 3 | Generation 3 |
+| Raspberry Pi Zero 2 W         | Generation 3 |
 | Raspberry Pi 4                | Generation 4 |
 
 #### Writing Image From Windows
