@@ -5,6 +5,7 @@
 #### [[Configuration]]
  * [[Dynamic DNS]]
  * [[HTTPS]]
+ * [[Cloudflare Tunnel]]
  * [[Installing Add-ons]]
 
 #### [[Common Peripherals]]
