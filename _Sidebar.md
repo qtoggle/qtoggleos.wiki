@@ -10,5 +10,3 @@
  * [[Installing Add-ons]]
 
 #### [[Common Peripherals]]
-
-#### [[Development]]
