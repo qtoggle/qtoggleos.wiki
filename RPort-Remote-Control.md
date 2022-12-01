@@ -9,6 +9,10 @@ To enable [RPort](https://rport.io/) remote control on your device, create the `
     RPORT_SERVER=<server_host>
     RPORT_TUNNELS="'remote_port1:local_port1 remote_port2:local_port2 ...'"
 
+This configuration file is evaluated by `bash`, so you can execute commands such as:
+
+    RPORT_ID=$(cat /data/my_id.txt)
+
 ## Default Values
 
     RPORT_ID=${OS_PREFIX}-${BOARD_SN}
