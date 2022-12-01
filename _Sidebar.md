@@ -8,5 +8,6 @@
  * [[Cloudflare Tunnel]]
  * [[RPort Remote Control]]
  * [[Installing Add-ons]]
+ * [[Extensions]]
 
 #### [[Common Peripherals]]
