@@ -6,6 +6,7 @@
  * [[Dynamic DNS]]
  * [[HTTPS]]
  * [[Cloudflare Tunnel]]
+ * [[RPort Remote Control]]
  * [[Installing Add-ons]]
 
 #### [[Common Peripherals]]
