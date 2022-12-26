@@ -9,7 +9,7 @@
 ## Requirements
 
 #### You'll definitely need:
- * a [Raspberry Pi](https://www.raspberrypi.org/products/) board (all models are supported, but generations 3 and 4 are recommended) or one of the alternative supported boards
+ * a [Raspberry Pi](https://www.raspberrypi.org/products/) board (all models are supported, but generations 3 and 4 are recommended) or one of the alternative supported boards (e.g. [NanoPi R1](https://www.friendlyelec.com/index.php?route=product/product&product_id=248))
  * a micro SD card (the minimum required capacity is 2GB)
  * a power supply unit capable of delivering enough current for your Pi and connected peripherals
  * a laptop or desktop machine equipped with an SD card reader (running the OS of your preference)
@@ -92,6 +92,14 @@ When booting qToggleOS for the first time, it will perform a few setup tasks bef
  * creating and formatting the data partition on the entire remaining SD card space
  * generating [SSH](https://github.com/ccrisan/thingos/wiki/SSH) host keys
  * preparing the configuration for various services
+
+#### Internal Wi-Fi Access Point
+
+If the system doesn't sense a network connection at boot (if you haven't plugged in a wired network cable), it will automatically start its internal Wi-Fi AP with a SSID of the format `qtos-XXXXXXXX` and a password set to `12345678`.
+
+Once connected with your mobile phone or laptop, it will behave like a captive portal, asking for login. Use `admin` and empty password when prompted for login. It will redirect you to the settings page where you can configure your system, including a local Wi-Fi connection.
+
+The unit will automatically reboot if no connection to the internal AP is being made within 2 minutes.
 
 #### Accessing The Web App
 
