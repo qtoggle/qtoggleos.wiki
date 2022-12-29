@@ -9,5 +9,6 @@
  * [[RPort Remote Control]]
  * [[Installing Add-ons]]
  * [[Extensions]]
+ * [[Zigbee]]
 
 #### [[Common Peripherals]]
