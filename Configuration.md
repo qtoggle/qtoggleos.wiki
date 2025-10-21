@@ -7,13 +7,13 @@
 
 ## qtoggleserver.conf
 
-qToggleServer is configured via the [`qtoggleserver.conf`](https://github.com/qtoggle/qtoggleserver/wiki/qtoggleserver.conf) file that lives in `/data/etc`. At first boot it is copied from `/etc/qtoggleserver.conf` which is a system-provided default configuration.
+qToggleServer is configured via the [`qtoggleserver.conf`](https://github.com/qtoggle/qtoggleserver/wiki/qtoggleserver.conf) file that lives in `/data/qtoggleserver/etc`. At first boot it is copied from `/etc/qtoggleserver.conf` which is a system-provided default configuration.
 
 To edit the configuration file you can:
 
  * log in remotely using [SSH](https://github.com/ccrisan/thingos/wiki/SSH) and use the `nano` editor:
 
-        # nano /data/etc/qtoggleserver.conf
+        # nano /data/qtoggleserver/etc/qtoggleserver.conf
 
  * insert the SD card into your Windows or OSX laptop and provide your `qtoggleserver.conf` file on the boot partition
  * insert the SD card into your Linux laptop and edit the `/etc/qtoggleserver.conf` file on the data partition
@@ -25,7 +25,7 @@ See [Partitions](https://github.com/ccrisan/thingos/wiki/Partitions) for more de
 
 qToggleOS can store data using one of the various available persistence drivers, which correspond to different underlying technologies, ranging from simple JSON files to database servers. Choosing one particular persistence driver is an important matter and should be done based on the way your qToggleOS setup will be used.
 
-One important thing to note is that while a plain qToggleServer installation will use the JSON driver by default, a freshly installed qToggleOS is configured to use Postgres, which offers all possible functionalities (except for Raspberry Pi 1st generation and Zero, where Redis is used by default).
+One thing to note is that while a plain qToggleServer installation will use the JSON driver by default, a freshly installed qToggleOS is configured to use Postgres, which offers all possible functionalities.
 
 See the [Select Persistence Driver](https://github.com/qtoggle/qtoggleserver/wiki/Select-Persistence-Driver) page for details on available drivers and reasons to choose one or another.
 
