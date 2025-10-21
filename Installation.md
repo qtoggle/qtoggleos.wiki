@@ -8,17 +8,17 @@
 
 ## Requirements
 
-#### You'll definitely need:
- * a [Raspberry Pi](https://www.raspberrypi.org/products/) board (all models are supported, but generations 3 and 4 are recommended) or one of the alternative supported boards (e.g. [NanoPi R1](https://www.friendlyelec.com/index.php?route=product/product&product_id=248))
+#### You'll need:
+ * a [Raspberry Pi](https://www.raspberrypi.org/products/) board (any model with a 64-bit core) or one of the alternative supported boards (e.g. [NanoPi R1](https://www.friendlyelec.com/index.php?route=product/product&product_id=248))
  * a micro SD card (the minimum required capacity is 2GB)
- * a power supply unit capable of delivering enough current for your Pi and connected peripherals
+ * a power supply unit capable of delivering enough current for your board and connected peripherals
  * a laptop or desktop machine equipped with an SD card reader (running the OS of your preference)
  * a properly configured local network
 
 #### You may also need:
  * a case for your Pi
- * Wi-Fi and/or Bluetooth USB adapters, if your Pi board does not come with Wi-Fi/Bluetooth on-board adapter
- * an Ethernet cable, if you plan to connect the Pi to your wired network
+ * Wi-Fi and/or Bluetooth USB adapters, if your board does not come with Wi-Fi/Bluetooth on-board adapter
+ * an Ethernet cable, if you plan to connect the board to your wired network
  * an HDMI monitor and a keyboard, in case you must do some troubleshooting in the absence of a network connection
  * various peripherals, such as USB adapters, sensors and GPIO expansion boards that you may wish to use
 
@@ -29,28 +29,11 @@
 
 All versions and variants of the OS images are available for download on the [Releases](https://github.com/qtoggle/qtoggleos/releases) page.
 
-Choose the *Latest release*, unless you know what you're doing. At the end of the release notes, you'll find download links corresponding to all Raspberry Pi generations, of the following format:
+Choose the *Latest release*, unless you know what you're doing. At the end of the release notes, you'll find download links corresponding to supported platforms, in the following format:
 
-    qtoggleos-raspberrypi<generation>-<version>.img.xz
+    qtoggleos-<platform>-<version>.img.xz
 
-The missing *generation* refers to the first generation. **It is important to choose the correct image for your board, otherwise it won't boot**. The following table indicates model - generation correspondence:
-
-| Model                         | Generation   |
-|-------------------------------|--------------|
-| Raspberry Pi Model A          | Generation 1 |
-| Raspberry Pi Model B          | Generation 1 |
-| Raspberry Pi Model A+         | Generation 1 |
-| Raspberry Pi Model B+         | Generation 1 |
-| Raspberry Pi Compute Module   | Generation 1 |
-| Raspberry Pi Zero             | Generation 1 |
-| Raspberry Pi Zero W           | Generation 1 |
-| Raspberry Pi 2 B              | Generation 2 |
-| Raspberry Pi 3 B              | Generation 3 |
-| Raspberry Pi 3 B+             | Generation 3 |
-| Raspberry Pi 3 A              | Generation 3 |
-| Raspberry Pi Compute Module 3 | Generation 3 |
-| Raspberry Pi Zero 2 W         | Generation 3 |
-| Raspberry Pi 4                | Generation 4 |
+**It is important to choose the correct image for your board, otherwise it won't boot**.
 
 #### Writing Image From Windows
 
@@ -58,27 +41,27 @@ If you're running Windows on your laptop, follow [these instructions](https://ww
 
 #### Writing Image From Linux Or macOS
 
-If you use Linux or macOS, there's a [writeimage.sh](https://raw.githubusercontent.com/qtoggle/qtoggleos/master/writeimage.sh) script that will do everything for you, including the optional setup of a wireless network connection and setting a static IP address.
+If you use Linux or macOS, there's a [writeimage.sh](https://raw.githubusercontent.com/qtoggle/qtoggleos/main/writeimage.sh) script that will do everything for you, including the optional setup of a wireless network connection and setting a static IP address.
 
 First, download the script on your laptop:
 
-    $ curl https://raw.githubusercontent.com/qtoggle/qtoggleos/master/writeimage.sh -o writeimage.sh
+    $ curl https://raw.githubusercontent.com/qtoggle/qtoggleos/main/writeimage.sh -o writeimage.sh
 
 Then run the script as follows (replacing the arguments with appropriate values):
 
-    $ sudo ./writeimage.sh -d /dev/mmcblk0 -i /path/to/qtoggleos-raspberrypi<gen>-<version>.img.xz
+    $ sudo ./writeimage.sh -d /dev/mmcblk0 -i /path/to/qtoggleos-<platform>-<version>.img.xz
 
 **note 1**: specify the device path to the disk and not to some partition (e.g. `/dev/mmcblk0` instead of `/dev/mmcblk0p1`)
 
-**note 2**: the `writeimage.sh` script will decompress the downloaded OS image for you
+**note 2**: the `writeimage.sh` script will decompress the compressed OS image for you
 
 You can preconfigure a wireless network connection, when using the `writeimage.sh` script:
 
-    $ sudo ./writeimage.sh -d /dev/mmcblk0 -i /path/to/qtoggleos-raspberrypi<gen>-<version>.img.xz -n 'yournet:yourkey'
+    $ sudo ./writeimage.sh -d /dev/mmcblk0 -i /path/to/qtoggleos-<platform>-<version>.img.xz -n 'yournet:yourkey'
 
 If you prefer a static IP instead of DHCP, just run the script as follows (replacing the values with your own):
 
-    $ sudo ./writeimage.sh -d /dev/mmcblk0 -i /path/to/qtoggleos-raspberrypi<gen>-<version>.img.xz -s '192.168.1.101/24:192.168.1.1:8.8.8.8'
+    $ sudo ./writeimage.sh -d /dev/mmcblk0 -i /path/to/qtoggleos-<platform>-<version>.img.xz -s '192.168.1.101/24:192.168.1.1:8.8.8.8'
 
 In fact, any other image writing method should work, including using the Unix `dd` command. You can even use [Etcher](https://www.balena.io/etcher/) which is available for Linux and macOS, if you prefer a friendly user interface.
 
@@ -103,7 +86,7 @@ The unit will automatically reboot if no connection to the internal AP is being 
 
 #### Accessing The Web App
 
-To access the qToggleServer [web app](https://github.com/qtoggle/qtoggleserver/wiki/Web-App), you'll have to point your browser to the IP address of your Raspberry Pi board (on default HTTP port 80). You can find your board's IP address by:
+To access the qToggleServer [web app](https://github.com/qtoggle/qtoggleserver/wiki/Web-App), you'll have to point your browser to the IP address of your board (on default HTTP port 80). You can find your board's IP address by:
 
  * scanning your local network using smart phone apps such as [Fing](https://www.fing.com/)
  * looking through your router's DHCP leases for a hostname of the form `qtos-XXXXXXXX`
@@ -119,14 +102,14 @@ After making sure that you can access and log into the web app, you should proce
 
 ## Troubleshooting
 
-Most booting issues can be identified by attaching a display to the Raspberry Pi board and reading the boot log. When the display is not an option, you can insert the SD card into your laptop and inspect the `/log/boot.log` file on your *data* partition (you'll need Linux to read that, though).
+Most booting issues can be identified by attaching a display to the board (or a serial debugging adapter) and reading the boot log. When the display is not an option, you can insert the SD card into your laptop and inspect the `/log/boot.log` file on your *data* partition (you'll need Linux to read that, though).
 
 #### System won't boot
 
 Make sure:
- * you have [downloaded](https://github.com/qtoggle/qtoggleos/wiki/Installation#download-os-image) the correct OS image for your board (double check your board model and the table above)
+ * you have [downloaded](https://github.com/qtoggle/qtoggleos/wiki/Installation#download-os-image) the correct OS image for your board
  * you have decompressed the image file, if you're not using `writeimage.sh` (the file should have `.img` extension)
- * the SD card you're using actually works and is compatible with your Raspberry Pi (see if Raspbian boots from it)
+ * the SD card you're using actually works and is compatible with your board
 
 #### System continuously rebooting
 
@@ -142,7 +125,7 @@ The majority of reboot loops are caused by improperly configured network connect
 
 If you're using smartphone apps like Fing to identify devices on your network, make sure the phone is actually connected to your Wi-Fi network.
 
-Connecting a display to your Pi will show the boot log, which prints the IP address(es) of your board.
+Connecting a display to your board will show the boot log, which prints the IP address(es) of your board.
 
 When using DHCP, your DHCP service (usually your router) will show leases (IP addresses) allocated to various devices on your network. Look for a device named something like `qtos-XXXXXXXX`.
 
