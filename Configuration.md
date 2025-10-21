@@ -15,7 +15,7 @@ To edit the configuration file you can:
 
         # nano /data/qtoggleserver/etc/qtoggleserver.conf
 
- * insert the SD card into your Windows or OSX laptop and provide your `qtoggleserver.conf` file on the boot partition
+ * insert the SD card into your Windows laptop or Mac and provide your `qtoggleserver.conf` file on the boot partition
  * insert the SD card into your Linux laptop and edit the `/etc/qtoggleserver.conf` file on the data partition
 
 See [Partitions](https://github.com/ccrisan/thingos/wiki/Partitions) for more details on the partitions layout.
