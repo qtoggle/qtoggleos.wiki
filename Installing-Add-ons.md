@@ -26,6 +26,9 @@ Finally, restart the entire Docker Compose project:
 
 You'll find the `addons` command handy if you want to manage your add-ons. Just run it without arguments and you'll see what it can do for you.
 
+You can also upgrade it to the latest version by running:
+
+    # addons upgrade <add-on>
 
 ## Internals
 
